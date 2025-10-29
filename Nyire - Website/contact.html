@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Nyire Rogers-Battle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+  <header class="site-header">
+    <div class="logo"><a href="index.html">Nyire<span class="accent">.</span></a></div>
+    <nav class="nav" id="nav6">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="resume.html">Resume</a>
+      <a href="projects.html">Projects</a>
+      <a href="organizations.html">Organizations</a>
+      <a href="contact.html" class="active cta">Contact</a>
+      <button id="nav-toggle-6" aria-label="Toggle menu" class="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="contact">
+      <h1>Contact</h1>
+      <p class="lead">Want to collaborate or learn more about my work? Reach out — I respond to messages promptly.</p>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" id="name" required />
+        </label>
+
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" id="email" required />
+        </label>
+
+        <label>
+          <span>Message</span>
+          <textarea name="message" id="message" rows="6" required></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Send Message</button>
+          <button type="button" id="mailto-fallback" class="btn ghost">Open Email</button>
+        </div>
+
+        <div id="form-status" class="form-status" aria-live="polite"></div>
+      </form>
+
+      <div class="contact-info">
+        <p><strong>Email</strong>: <a href="mailto:nyire2507@gmail.com">nyire2507@gmail.com</a></p>
+        <p><strong>Location</strong>: Virginia, USA</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year6"></span> Nyire Rogers-Battle</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

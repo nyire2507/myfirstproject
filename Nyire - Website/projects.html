@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects — Nyire Rogers-Battle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+  <header class="site-header">
+    <div class="logo"><a href="index.html">Nyire<span class="accent">.</span></a></div>
+    <nav class="nav" id="nav4">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="resume.html">Resume</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="organizations.html">Organizations</a>
+      <a href="contact.html" class="cta">Contact</a>
+      <button id="nav-toggle-4" aria-label="Toggle menu" class="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="projects">
+      <h1>Projects</h1>
+      <div class="grid projects-grid">
+        <!-- NBA2K MyFinder card -->
+        <article class="project-card" id="nba2k">
+          <div class="card-head">
+            <h2>NBA2K MyFinder</h2>
+            <span class="tag">Mobile App</span>
+          </div>
+          <p class="muted">A mobile app I created for NBA2K players to find others to play with and upload their favorite clips.</p>
+          <ul>
+            <li>Matchmaking system for players</li>
+            <li>Clip upload & gallery feature</li>
+            <li>Simple user profiles & filters</li>
+          </ul>
+          <div class="project-actions">
+            <button class="btn small" data-project="nba2k">View Details</button>
+            <a href="contact.html" class="btn ghost small">Ask Me</a>
+          </div>
+        </article>
+
+        <!-- Placeholder for future projects -->
+        <article class="project-card">
+          <div class="card-head">
+            <h2>Future Project — Coming Soon</h2>
+            <span class="tag">TBD</span>
+          </div>
+          <p class="muted">More apps and web projects coming as I continue to learn and build.</p>
+          <div class="project-actions">
+            <a class="btn small ghost" href="contact.html">Collaborate</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Project modal (hidden by default) -->
+    <div id="project-modal" class="modal" aria-hidden="true">
+      <div class="modal-panel">
+        <button class="modal-close" aria-label="Close">✕</button>
+        <div id="modal-content"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year4"></span> Nyire Rogers-Battle</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
